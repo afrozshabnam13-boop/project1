@@ -1,0 +1,53 @@
+body {
+    font-family:cursive;
+    background-color:black;
+    color:red;
+}
+
+h2 {
+    color:darkolivegreen;
+}
+
+a {
+    color:yellow;
+    text-decoration: none;
+}
+
+a:hover {
+    color:darkblue;
+}
+
+ul>li {
+    font-weight: bold;
+}
+
+h1+p {
+    background-color: lightgrey;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+ul li:hover {
+    color:blue;
+}
+
+ul li:nth-child(3) {
+    background-color:green;
+}
+
+p:not(:first-of-type) {
+    text-decoration: underline;
+}
+
+ul li::before {
+    content: "🔥";
+}
+
+a::after {
+    content: "🔵"
+}
+
+p::first-letter {
+    font-size: 200%;
+    color:rgb(0, 255, 221);
+}
